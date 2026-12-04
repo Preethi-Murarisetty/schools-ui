@@ -1,0 +1,181 @@
+.public-page-header {
+  padding-top: clamp(3rem, 7vw, 5rem);
+}
+
+.public-page-header .page-intro {
+  margin-bottom: var(--space-8);
+}
+
+.about-page-extra {
+  padding-block: clamp(3rem, 7vw, 5rem);
+  background: var(--color-surface);
+  scroll-margin-top: 5.5rem;
+}
+
+.about-page-extra + .about-page-extra {
+  border-top: 1px solid var(--color-border);
+}
+
+.about-page-extra h2 {
+  margin-bottom: var(--space-4);
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.about-page-extra > .container > p {
+  max-width: 52rem;
+  font-size: 1rem;
+}
+
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.vision-mission-grid article,
+.principal-message,
+.school-highlight {
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-white);
+}
+
+.vision-mission-grid h3,
+.principal-message h3 {
+  margin-bottom: var(--space-3);
+  font-size: 1.15rem;
+}
+
+.principal-message {
+  margin-top: var(--space-6);
+  border-left: 3px solid var(--color-yellow);
+}
+
+.principal-demo-label {
+  margin-bottom: var(--space-2);
+  color: var(--color-green-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.principal-message blockquote {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.school-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.school-highlight {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+}
+
+.school-highlight strong {
+  color: var(--color-navy);
+}
+
+.school-highlight span {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.about-facilities-heading {
+  margin-bottom: var(--space-8);
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  text-align: center;
+}
+
+.academics-page-details {
+  padding-block: clamp(3rem, 7vw, 5rem);
+  background: var(--color-white);
+}
+
+.academics-page-details .page-intro {
+  margin-bottom: var(--space-8);
+}
+
+.academic-approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.academic-approach-card {
+  padding: var(--space-6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+  scroll-margin-top: 6rem;
+}
+
+.academic-approach-card h2 {
+  margin-bottom: var(--space-4);
+  font-size: 1.2rem;
+}
+
+.academic-approach-card ul {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.academic-approach-card li {
+  padding-left: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+}
+
+.legal-page {
+  min-height: 55vh;
+  padding-block: clamp(3rem, 7vw, 5rem);
+}
+
+.legal-page .page-intro {
+  margin-inline: 0;
+  text-align: left;
+}
+
+.legal-page-content {
+  max-width: 52rem;
+}
+
+.legal-page-content section + section {
+  margin-top: var(--space-6);
+}
+
+.legal-page-content h2 {
+  margin-bottom: var(--space-2);
+  font-size: 1.2rem;
+}
+
+.legal-page-content p {
+  line-height: 1.7;
+}
+
+@media (max-width: 48rem) {
+  .vision-mission-grid,
+  .school-highlights,
+  .academic-approach-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vision-mission-grid article,
+  .principal-message,
+  .school-highlight,
+  .academic-approach-card {
+    padding: var(--space-4);
+  }
+}

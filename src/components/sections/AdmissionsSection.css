@@ -1,0 +1,252 @@
+.admissions-section {
+  padding-block: var(--section-space);
+  background: var(--color-white);
+  scroll-margin-top: 5.5rem;
+}
+
+.admission-process {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+  scroll-margin-top: 6rem;
+}
+
+.admission-process-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+.admission-process-heading h3,
+.admission-documents h3,
+.admission-form-heading h3 {
+  margin-bottom: var(--space-2);
+  font-size: 1.4rem;
+}
+
+.admission-process-heading > p {
+  max-width: 29rem;
+  font-size: 0.9rem;
+}
+
+.admission-section-label,
+.admission-form-eyebrow {
+  margin-bottom: var(--space-2);
+  color: var(--color-green-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.admission-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.admission-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.admission-step-number {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--color-yellow-soft);
+  color: var(--color-navy);
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.admission-steps h4 {
+  margin-bottom: var(--space-2);
+  font-size: 0.98rem;
+}
+
+.admission-steps p {
+  font-size: 0.87rem;
+  line-height: 1.55;
+}
+
+.admission-documents {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--space-8);
+  margin-top: var(--space-8);
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+  scroll-margin-top: 6rem;
+}
+
+.admission-documents > div > p:last-child {
+  max-width: 35rem;
+  font-size: 0.92rem;
+}
+
+.admission-documents ul {
+  display: grid;
+  align-content: center;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.admission-documents li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  color: var(--color-text);
+  font-size: 0.94rem;
+}
+
+.admission-documents li svg {
+  flex: 0 0 auto;
+  color: var(--color-green);
+}
+
+.admission-form-panel {
+  max-width: 54rem;
+  margin: var(--space-12) auto 0;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface);
+  scroll-margin-top: 6rem;
+}
+
+.admission-form-heading {
+  margin-bottom: var(--space-6);
+}
+
+.admission-form-heading > p:last-child {
+  font-size: 0.95rem;
+}
+
+.school-form {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.school-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.school-form label {
+  display: grid;
+  gap: var(--space-2);
+  color: var(--color-navy);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.school-form-full {
+  grid-column: 1 / -1;
+}
+
+.school-form input,
+.school-form select,
+.school-form textarea {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #bdc9c3;
+  border-radius: var(--radius-small);
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+.school-form textarea {
+  min-height: 7rem;
+  resize: vertical;
+}
+
+.school-form input:focus,
+.school-form select:focus,
+.school-form textarea:focus {
+  border-color: var(--color-green);
+  outline: 2px solid rgb(69 107 80 / 18%);
+}
+
+.school-form-note {
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.form-feedback {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-small);
+  font-size: 0.92rem;
+}
+
+.form-feedback-error {
+  background: #fff0ed;
+  color: #8a3023;
+}
+
+.form-feedback-success {
+  background: var(--color-green-soft);
+  color: var(--color-green-dark);
+}
+
+.school-form > .button {
+  justify-self: start;
+}
+
+.admissions-more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-8);
+}
+
+@media (max-width: 58rem) {
+  .admission-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 48rem) {
+  .admissions-section {
+    padding-block: var(--section-space);
+  }
+
+  .admission-process-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .admission-documents {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}
+
+@media (max-width: 36rem) {
+  .admission-steps,
+  .school-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .school-form-full {
+    grid-column: auto;
+  }
+
+  .school-form > .button {
+    width: 100%;
+  }
+}

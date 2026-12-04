@@ -1,0 +1,152 @@
+.contact-section {
+  padding-block: var(--section-space);
+  background: var(--color-surface);
+  scroll-margin-top: 5.5rem;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: var(--space-8);
+}
+
+.contact-information,
+.contact-form-panel {
+  min-width: 0;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-white);
+}
+
+.contact-demo-disclosure {
+  margin-bottom: var(--space-5);
+  padding: var(--space-4);
+  border-left: 3px solid var(--color-yellow);
+  background: var(--color-yellow-soft);
+}
+
+.contact-demo-disclosure strong {
+  display: block;
+  margin-bottom: var(--space-1);
+  color: var(--color-navy);
+  font-size: 0.9rem;
+}
+
+.contact-demo-disclosure p {
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.contact-details-list {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+}
+
+.contact-details-list > div {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.contact-details-list dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-navy);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.contact-details-list dt svg {
+  flex: 0 0 auto;
+  color: var(--color-green);
+}
+
+.contact-details-list dd {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-map-placeholder {
+  display: grid;
+  min-height: 12rem;
+  place-content: center;
+  justify-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+  padding: var(--space-5);
+  border: 1px dashed #bdc9c3;
+  border-radius: var(--radius-small);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.contact-map-placeholder > svg {
+  color: var(--color-green);
+}
+
+.contact-map-placeholder strong {
+  color: var(--color-navy);
+  font-size: 0.96rem;
+}
+
+.contact-map-placeholder p {
+  font-size: 0.84rem;
+}
+
+.contact-map-placeholder iframe {
+  width: 100%;
+  min-height: 12rem;
+  border: 0;
+}
+
+.contact-form-panel h3 {
+  margin-bottom: var(--space-2);
+  font-size: 1.4rem;
+}
+
+.contact-form-description {
+  margin-bottom: var(--space-5);
+  font-size: 0.92rem;
+}
+
+.contact-form-panel .school-form {
+  gap: var(--space-3);
+}
+
+.contact-demo-note {
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.contact-form-panel .button {
+  justify-self: start;
+}
+
+@media (max-width: 54rem) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 48rem) {
+  .contact-section {
+    padding-block: var(--section-space);
+  }
+}
+
+@media (max-width: 36rem) {
+  .contact-details-list > div {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+
+  .contact-form-panel .button {
+    width: 100%;
+  }
+}

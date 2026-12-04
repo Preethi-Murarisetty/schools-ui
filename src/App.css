@@ -1,0 +1,37 @@
+.page-placeholder {
+  width: min(
+    calc(100% - var(--container-gutter) - var(--container-gutter)),
+    var(--container-width)
+  );
+  margin-inline: auto;
+  padding-block: clamp(var(--space-12), 10vw, var(--space-16));
+}
+
+.page-placeholder h1 {
+  max-width: 16ch;
+  margin-bottom: var(--space-4);
+  color: var(--color-navy);
+}
+
+.page-placeholder > p {
+  max-width: 54ch;
+  font-size: var(--font-size-lead);
+}
+
+.admin-placeholder {
+  width: 100%;
+  min-height: 100vh;
+  padding: var(--space-8) var(--container-gutter);
+  border-inline: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+@media (max-width: 48rem) {
+  .page-placeholder {
+    padding-block: var(--space-12);
+  }
+
+  .admin-placeholder {
+    padding-block: var(--space-6);
+  }
+}

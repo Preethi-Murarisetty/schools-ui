@@ -1,0 +1,39 @@
+.activities-section {
+  padding-block: var(--section-space);
+  background: var(--color-surface);
+  scroll-margin-top: 5.5rem;
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.activities-more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-8);
+}
+
+@media (max-width: 64rem) {
+  .activities-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 48rem) {
+  .activities-section {
+    padding-block: var(--section-space);
+  }
+
+  .activities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 34rem) {
+  .activities-grid {
+    grid-template-columns: 1fr;
+  }
+}
